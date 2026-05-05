@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini AI Chatbot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body
+    class="bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 min-h-screen flex items-center justify-center p-4"
+  >
+    <div
+      class="w-full max-w-2xl h-screen md:h-[600px] bg-white rounded-2xl shadow-2xl flex flex-col overflow-hidden"
+    >
+      <!-- Header -->
+      <div
+        class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-4 flex items-center justify-between"
+      >
+        <div>
+          <h1 class="text-2xl font-bold">RAJA AI</h1>
+          <p class="text-blue-100 text-sm">By Raja AI</p>
+        </div>
+        <div
+          class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center"
+        >
+          <span class="text-xl">♔</span>
+        </div>
+      </div>
+
+      <!-- Chat Box -->
+      <div
+        id="chat-box"
+        class="chat-box-custom flex-1 overflow-y-auto px-6 py-4 space-y-4 bg-gradient-to-b from-white to-gray-50"
+      >
+        <!-- Messages will be added here -->
+      </div>
+
+      <!-- Input Form -->
+      <div class="border-t border-gray-200 bg-white px-6 py-4">
+        <form id="chat-form" class="flex gap-3">
+          <input
+            type="text"
+            id="user-input"
+            placeholder="Type your message here..."
+            autocomplete="off"
+            required
+            class="flex-1 px-4 py-3 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all placeholder-gray-400"
+          />
+          <button
+            type="submit"
+            class="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white px-6 py-3 rounded-full font-semibold transition-all duration-200 hover:shadow-lg active:scale-95"
+          >
+            Send
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
